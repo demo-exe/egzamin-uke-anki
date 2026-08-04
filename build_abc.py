@@ -14,8 +14,9 @@ CRT = 1411124400            # collection epoch; keep stable across builds
 NOTE_BASE = 1785419474635   # deterministic note/card ids (Anki matches by guid)
 
 # study order: easiest first, technika last; numbering assigned per mode
-ORDER = ['icao', 'pl', 'II', 'III', 'IV', 'I']
+ORDER = ['pojecia', 'icao', 'pl', 'II', 'III', 'IV', 'I']
 DECKS = {
+    'pojecia': (2059402007, 'Pojęcia i skróty'),
     'icao': (2059402005, 'Alfabet fonetyczny (ICAO)'),
     'pl':   (2059402006, 'Alfabet fonetyczny (PL)'),
     'II':   (2059402002, 'BHP'),
@@ -167,7 +168,14 @@ def main(mode, out):
                 json.dumps(decks), json.dumps(DCONF), '{}'))
 
     def rows(key):
-        if key == 'icao':
+        if key == 'pojecia':
+            for e in bank['pojecia']:
+                front = esc(e['front'])
+                if 'img' in e:
+                    front += f'<br><img src="{e["img"]}">'
+                yield (e['guid'], front, esc(e['back']).replace('\n', '<br>'),
+                       esc(e['nota']), 'pojęcia', '', ' pojecia ')
+        elif key == 'icao':
             for letter, e in sorted(bank['alfabet_icao'].items()):
                 yield (e['guid'], f'Literowanie (ICAO): <b>{letter}</b>', esc(e['word']),
                        '', 'alfabet ICAO', '', ' literowanie ')

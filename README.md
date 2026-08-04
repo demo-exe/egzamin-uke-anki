@@ -9,19 +9,20 @@ Talia (karty, noty, weryfikacja odpowiedzi, szablon) powstała w większości pr
 
 Dwie wersje do wyboru (importuj jedną):
 
-- **`egzamin_uke_kat1_pelna.apkg`** (573 karty): komplet banku pytań + dodatki (alfabety literowania),
+- **`egzamin_uke_kat1_pelna.apkg`** (594 karty): komplet banku pytań + dodatki (słowniczek pojęć, alfabety literowania),
 - **`egzamin_uke_kat1_egzamin.apkg`** (521 kart): wyłącznie pytania z banku UKE.
 
 Subtalie pytań pokrywają się 1:1 z działami egzaminu, a numeracja idzie od najłatwiejszego do najtrudniejszego:
 
 | Subtalia (wersja pełna) | Karty | Dział banku UKE |
 |---|---|---|
-| 1-Alfabet fonetyczny (ICAO) | 26 | dodatek (wymagany praktycznie) |
-| 2-Alfabet fonetyczny (PL) | 26 | dodatek (ciekawostka) |
-| 3-BHP | 40 | II |
-| 4-Procedury operatorskie | 75 | III |
-| 5-Przepisy | 68 | IV |
-| 6-Technika | 338 | I |
+| 1-Pojęcia i skróty | 21 | dodatek (słowniczek: w.cz., SSB, EIRP, Yagi-Uda...) |
+| 2-Alfabet fonetyczny (ICAO) | 26 | dodatek (wymagany praktycznie) |
+| 3-Alfabet fonetyczny (PL) | 26 | dodatek (ciekawostka) |
+| 4-BHP | 40 | II |
+| 5-Procedury operatorskie | 75 | III |
+| 6-Przepisy | 68 | IV |
+| 7-Technika | 338 | I |
 
 W wersji "egzamin" te same cztery działy mają numery 1-4 (bez alfabetów).
 
@@ -59,7 +60,7 @@ python3 build_abc.py exam egzamin_uke_kat1_egzamin.apkg   # tylko bank pytań
 
 Źródłem prawdy są dwa elementy w repozytorium:
 
-- `bank_w3.json`: pytania, opcje, indeks poprawnej odpowiedzi, nota, tagi, GUID karty i ewentualna nazwa obrazka (`img`); osobne sekcje `alfabet_icao` i `alfabet_pl` (z wariantami imion). Poprawka treści lub noty = edycja tego pliku.
+- `bank_w3.json`: pytania, opcje, indeks poprawnej odpowiedzi, nota, tagi, GUID karty i ewentualna nazwa obrazka (`img`); osobne sekcje `alfabet_icao`, `alfabet_pl` (z wariantami imion) i `pojecia` (słowniczek). Poprawka treści lub noty = edycja tego pliku.
 - `media/`: obrazki do pytań, linkowane po nazwie pliku z pola `img`.
 
 GUID-y w banku są stałe, dzięki czemu przebudowana talia importuje się jako aktualizacja istniejących kart (bez utraty postępu). Przy nowej wersji banku UKE: przeparsować nowy PDF (`pdftotext -layout` + regex na "Pytanie N/338" i opcje "A./B./C.") i zaktualizować `bank_w3.json`, zachowując GUID-y.

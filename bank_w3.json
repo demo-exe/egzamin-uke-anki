@@ -6530,5 +6530,134 @@
    "word": "Zygmunt",
    "guid": "plspellZE"
   }
- }
+ },
+ "pojecia": [
+  {
+   "front": "Co oznaczają skróty w.cz., p.cz. i m.cz.?",
+   "back": "w.cz. = wielka (wysoka) częstotliwość: sygnał radiowy, od setek kHz wzwyż.\np.cz. = częstotliwość pośrednia: stała częstotliwość (np. 455 kHz, 10,7 MHz), na którą odbiornik przenosi każdy odbierany sygnał.\nm.cz. = mała częstotliwość: pasmo akustyczne (20 Hz-20 kHz), mowa przed modulacją i po detekcji.",
+   "nota": "Tor odbiornika: antena (w.cz.) -> przemiana (p.cz.) -> detektor -> głośnik (m.cz.).",
+   "guid": "pojecie01E"
+  },
+  {
+   "front": "Co oznaczają skróty KF i UKF (oraz angielskie HF, VHF, UHF)? Co to pasma WARC?",
+   "back": "KF = fale krótkie, 3-30 MHz (ang. HF, High Frequency): odbijają się od jonosfery, łączności światowe.\nUKF = fale ultrakrótkie, 30-300 MHz (ang. VHF, Very High Frequency): zasięg quasi-optyczny, pasma 6 m i 2 m.\nUHF (Ultra High Frequency) = 300-3000 MHz (np. pasmo 70 cm).\nPasma WARC = 30, 17 i 12 m, przyznane amatorom w 1979 r.; zwyczajowo nie robi się na nich zawodów.",
+   "nota": "",
+   "guid": "pojecie02E"
+  },
+  {
+   "front": "Jak działa mieszacz?",
+   "back": "Układ o dwóch wejściach: sygnał odbierany + lokalny generator (heterodyna). Na wyjściu daje sumę i różnicę częstotliwości wejściowych; odbiornik pracuje dalej na stałej różnicy, czyli częstotliwości pośredniej (p.cz.). To jest przemiana częstotliwości.\nSkutek uboczny: tę samą różnicę daje też sygnał po drugiej stronie heterodyny (odległy o 2 x p.cz.), czyli częstotliwość lustrzana; tłumi ją filtr wejściowy przed mieszaczem.",
+   "nota": "Na schemacie blokowym mieszacz poznasz po dwóch wejściach; heterodyna wchodzi z boku.",
+   "guid": "pojecie04E"
+  },
+  {
+   "front": "Co to jest fala nośna, wstęgi boczne i dewiacja?",
+   "back": "Fala nośna: niemodulowany sygnał w.cz. o stałej częstotliwości, nośnik informacji.\nWstęgi boczne: pasma po obu stronach nośnej powstające przy modulacji; cała informacja siedzi we wstęgach. AM = nośna + 2 wstęgi, SSB = tylko jedna wstęga.\nDewiacja (przy FM): maksymalna odchyłka częstotliwości od nośnej (amatorsko ok. +/-3 kHz).",
+   "nota": "",
+   "guid": "pojecie06E"
+  },
+  {
+   "front": "Czym różnią się emisje CW, AM, SSB i FM?",
+   "back": "CW (Continuous Wave) = telegrafia: kluczowana, niemodulowana nośna (alfabet Morse'a); najwęższa emisja.\nAM (Amplitude Modulation) = modulacja amplitudy: nośna + dwie wstęgi boczne; prosta, ale marnuje moc, bo sama nośna nie niesie informacji.\nSSB (Single SideBand) = AM z usuniętą falą nośną i jedną wstęgą boczną (LSB = wstęga dolna, Lower SideBand; USB = górna, Upper SideBand); pasmo ok. 2,4 kHz, standard fonii na KF. Konwencja: poniżej 10 MHz LSB, powyżej USB.\nFM (Frequency Modulation) = modulacja częstotliwości: amplituda stała, informacja siedzi w zmianach częstotliwości; szerokie pasmo, typowa dla UKF.",
+   "nota": "",
+   "guid": "pojecie07E"
+  },
+  {
+   "front": "Jakie są rodzaje kluczowania w emisjach cyfrowych? (CW, FSK/RTTY, PSK31)",
+   "back": "Kluczowanie = skokowa zmiana parametru nośnej:\namplitudy: CW (on-off keying, włącz/wyłącz),\nczęstotliwości: FSK (Frequency Shift Keying), np. RTTY (radioteletype, radiodalekopis) (dwie częstotliwości mark/space, typowy odstęp 170 Hz),\nfazy: PSK (Phase Shift Keying), np. PSK31 (31,25 Bd, pasmo ok. 31 Hz, szybkość dobrana do tempa pisania).",
+   "nota": "",
+   "guid": "pojecie08E"
+  },
+  {
+   "front": "Jak czytać oznaczenia emisji A1A, A3E, J3E, F3E?",
+   "back": "Schemat litera-cyfra-litera: rodzaj modulacji / rodzaj sygnału / rodzaj informacji.\nA = modulacja amplitudy, J = jednowstęgowa z wytłumioną nośną, F = modulacja częstotliwości.\n1 = jeden kanał cyfrowy bez podnośnej, 3 = sygnał analogowy.\nA = telegrafia odbierana słuchowo, E = fonia.\nCzyli: A1A = CW, A3E = AM, J3E = SSB, F3E = FM.",
+   "nota": "F jak FM: jedyna emisja zakazana w zakresie 50-52 MHz.",
+   "guid": "pojecie09E"
+  },
+  {
+   "front": "Czym różnią się moce PEP, ERP i EIRP?",
+   "back": "PEP (Peak Envelope Power) = moc szczytowa obwiedni: moc nadajnika w szczycie modulacji (tak podaje się limity dla SSB).\nERP (Effective Radiated Power) = efektywna moc promieniowana: moc doprowadzona x zysk anteny względem dipola.\nEIRP (Equivalent Isotropically Radiated Power) = to samo, ale względem źródła izotropowego; EIRP = ERP + 2,15 dB.\nNiektóre limity są w EIRP, np. 1 W na 135,7-137,8 kHz i 15 W na 5 MHz.",
+   "nota": "",
+   "guid": "pojecie11E"
+  },
+  {
+   "front": "Ile to 3, 6, 10 i 20 dB dla mocy, a ile dla napięcia?",
+   "back": "Moc: 3 dB = 2x, 10 dB = 10x, 20 dB = 100x (10·log P2/P1).\nNapięcie: 6 dB = 2x, 20 dB = 10x (20·log U2/U1, bo P ~ U kwadrat).",
+   "nota": "Ta sama liczba dB to inna krotność dla mocy i dla napięcia, klasyczna pułapka w zadaniach.",
+   "guid": "pojecie12E"
+  },
+  {
+   "front": "Czym różnią się dBm i dBW?",
+   "back": "To decybele odniesione do konkretnej mocy (miary bezwzględne, nie stosunek):\ndBm = moc względem 1 mW (0 dBm = 1 mW),\ndBW = moc względem 1 W (0 dBW = 1 W).\nPrzelicznik: dBW = dBm - 30. Przykład: 100 W = 20 dBW = 50 dBm.",
+   "nota": "",
+   "guid": "pojecie26E"
+  },
+  {
+   "front": "Co to jest S-metr?",
+   "back": "Wskaźnik siły odbieranego sygnału w odbiorniku, wyskalowany w stopniach S1-S9; 1 stopień S = 6 dB (2x napięcia).\nPowyżej S9 podaje się nadwyżkę w decybelach, np. \"S9+20 dB\".\nTo źródło litery S w raporcie RS/RST (R = czytelność, S = siła).",
+   "nota": "",
+   "guid": "pojecie25E"
+  },
+  {
+   "front": "Co to jest źródło izotropowe?",
+   "back": "Wyidealizowana antena-punkt, która promieniuje jednakowo silnie we wszystkie strony, jak żarówka zawieszona w pustej przestrzeni. W rzeczywistości nie da się jej zbudować; służy wyłącznie jako wzorzec odniesienia: zysk w dBi mówi, o ile antena skupia energię lepiej niż izotrop, a EIRP to moc odniesiona do takiego źródła.",
+   "nota": "",
+   "guid": "pojecie27E"
+  },
+  {
+   "front": "Czym różni się zysk anteny w dBi od zysku w dBd?",
+   "back": "dBi (i = isotropic) = zysk względem anteny izotropowej (hipotetycznego źródła promieniującego jednakowo we wszystkie strony).\ndBd (d = dipole) = zysk względem dipola półfalowego.\ndBi = dBd + 2,15, bo sam dipol ma zysk 2,15 dBi.",
+   "nota": "",
+   "guid": "pojecie13E"
+  },
+  {
+   "front": "Z czego składa się antena Yagi-Uda? (reflektor, wibrator, direktor, F/B)",
+   "back": "Reflektor (na rysunku element 1): najdłuższy, na końcu z tyłu.\nWibrator (element 2): element czynny, jedyny zasilany (zwykle dipol).\nDirektory (elementy 3 i 4): krótsze, z przodu; im więcej, tym większy zysk.\nListek główny = kierunek maksymalnego promieniowania (strzałka). Stosunek przód/tył (F/B, front/back) mówi, o ile dB antena tłumi sygnały z tyłu.",
+   "nota": "Nazwa od japońskich konstruktorów: Yagi i Uda.",
+   "guid": "pojecie14E",
+   "img": "fig-014-014.png"
+  },
+  {
+   "front": "Co to jest dipol półfalowy, polaryzacja anteny i balun?",
+   "back": "Dipol półfalowy: antena zbudowana z dwóch drutów wycelowanych w przeciwne strony, zasilana w środku (każde ramię ma ok. ćwierć długości fali); wzorzec zysku 0 dBd.\nPolaryzacja: orientacja pola elektrycznego fali = położenie anteny (pozioma lub pionowa); niezgodność polaryzacji anten na UKF daje duże straty.\nBalun (BALanced-UNbalanced, symetryzator): łączy niesymetryczny koncentryk z symetrycznym dipolem; bez niego promieniuje ekran kabla.",
+   "nota": "",
+   "guid": "pojecie15E"
+  },
+  {
+   "front": "Co to jest SWR (WFS) i do czego służy sztuczne obciążenie?",
+   "back": "SWR (Standing Wave Ratio) = współczynnik fali stojącej (pol. WFS): miara dopasowania anteny do nadajnika i kabla 50 om. 1:1 = idealnie; im wyżej, tym większa część mocy wraca do nadajnika.\nSztuczne obciążenie: rezystor 50 om podłączany zamiast anteny, pochłania całą moc; pozwala stroić i testować nadajnik bez promieniowania w eter.",
+   "nota": "",
+   "guid": "pojecie16E"
+  },
+  {
+   "front": "Co oznaczają czułość i selektywność odbiornika?",
+   "back": "Czułość: zdolność odbioru bardzo słabych sygnałów; ogranicza ją szum własny pierwszych stopni odbiornika.\nSelektywność: zdolność wybrania pożądanego sygnału i stłumienia sąsiednich; zapewniają ją filtry (im węższe i o bardziej stromych zboczach, tym lepiej).",
+   "nota": "",
+   "guid": "pojecie17E"
+  },
+  {
+   "front": "Jakie niepożądane sygnały mogą pojawić się na wyjściu nadajnika?",
+   "back": "Harmoniczne: wielokrotności częstotliwości pracy (2f, 3f...); tłumi je filtr wyjściowy.\nProdukty intermodulacji: kombinacje częstotliwości (np. 2f1-f2) powstające na nieliniowych elementach, gdy miesza się kilka sygnałów.\nKliki kluczowania: trzaski o szerokim widmie przy zbyt ostrych zboczach telegrafii; łagodzi je kształtowanie obwiedni (zbocza ok. 5 ms).",
+   "nota": "",
+   "guid": "pojecie18E"
+  },
+  {
+   "front": "Czym różni się szeregowy obwód rezonansowy LC od równoległego?",
+   "back": "Obwód LC (cewka + kondensator) w rezonansie wyróżnia jedną częstotliwość.\nSzeregowy: w rezonansie impedancja MINIMALNA; wpięty w tor sygnału w rezonansie przepuszcza, poza rezonansem blokuje (filtr przepustowy).\nRównoległy: w rezonansie impedancja MAKSYMALNA; wpięty w tor sygnału w rezonansie blokuje, poza rezonansem przepuszcza (filtr zaporowy), np. obwód strojony wzmacniacza.",
+   "nota": "Mnemonik: Szeregowy Zwiera, Równoległy Zapiera.",
+   "guid": "pojecie19E"
+  },
+  {
+   "front": "Jak rozchodzą się fale krótkie? (jonosfera, MUF, LUF, fading)",
+   "back": "KF odbijają się od zjonizowanych warstw jonosfery, stąd łączności międzykontynentalne.\nMUF (Maximum Usable Frequency) = najwyższa częstotliwość, która jeszcze odbija się dla danej trasy (rośnie z aktywnością Słońca).\nLUF (Lowest Usable Frequency) = najniższa użyteczna częstotliwość (niżej sygnał pochłania warstwa D). Okno łączności leży między LUF a MUF.\nZanik (fading): falowanie siły sygnału przy propagacji wielodrogowej.",
+   "nota": "NVIS = nadawanie stromo w górę: pokrycie 0-300 km bez martwej strefy.",
+   "guid": "pojecie20E"
+  },
+  {
+   "front": "Co to jest przemiennik i dlaczego stoi na wzniesieniu?",
+   "back": "Automatyczna stacja retransmisyjna: odbiera na jednej częstotliwości i równocześnie nadaje na innej (na 2 m odstęp nadawanie/odbiór to 600 kHz), wydłużając zasięg łączności UKF.\nStoi wysoko, bo zasięg UKF jest quasi-optyczny. Formalnie to stacja bezobsługowa: pozwolenie kat. 5, prefiks SR.",
+   "nota": "",
+   "guid": "pojecie22E"
+  }
+ ]
 }
